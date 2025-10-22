@@ -1,0 +1,29 @@
+.feature {
+  background: #fafafa;
+  height: 423px;
+  .feature__wrapper {
+    h3 {
+      padding-top: 58px;
+      font-weight: 500;
+      font-size: 23px;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      text-align: center;
+      color: #373737;
+      opacity: 0.73;
+    }
+    .feature_img{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 74px;
+      margin-top: 86px;
+    }
+    .carusel {
+        display: block;
+        margin-top: 104px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+  }
+}

@@ -1,0 +1,27 @@
+.header__wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+  ul {
+    display: flex;
+    align-items: center;
+    gap: 68px;
+    li {
+      font-weight: 500;
+      font-size: 17px;
+      a {
+        color: #373737;
+      }
+      .header__btn {
+        width: 111px;
+        height: 42px;
+        text-align: center;
+        color: #505050;
+        border: 2px solid #717cff;
+        border-radius: 5px;
+        padding: 9px 32px 13px 35px;
+      }
+    }
+  }
+}
